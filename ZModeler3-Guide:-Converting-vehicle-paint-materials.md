@@ -4,3 +4,49 @@ VMS uses emissive liveries with the `vehicle_paint4_emissive` shader, which conf
 
 The most common paint material found on most vehicles, `vehicle_paint3`, has the details on UV#2 and the dirt/spec map on UV#1. Unfortunately, `vehicle_paint1` is the opposite: detail is on UV#1 and dirt/spec is on UV#2. Therefore, you need to swap the UV map between channel 1 and channel 2. There is no quick way to just swap them; this guide walks you through the steps. 
 
+### Overview of approach
+
+The approach is to switch all meshes with paint materials temporarily to a material which has 3 UV channels (`vehicle_paint8`), use the UV Map tool to swap the UV maps around, then set the new `vehicle_paint1` material onto those meshes.
+
+### 1: Identify materials which need to be changed
+
+Look in the Material Browser for any material which has `Adapt vehicle_paintX`, where `X` is any number other than 1. The most common will be `vehicle_paint3`. On simple models you may only have one such material; more complex models may have multiple.
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/01.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/01.png)
+
+### 2: Create a temporary material
+
+Create a new material, name it `vehicle_template_3UV` or something else that makes sense to you, and set it to `vehicle_paint8` material type. Create one of these for every existing paint material that needs to be converted. If you do have multiple, make sure to name them clearly so you don't get confused in later steps.
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/02.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/02.png)
+
+### 3: Swap the materials
+
+Drag and drop the temporary material onto the original material it will replace. You will get a pop-up with several options; choose "Swap in scene". You should see the vehicle change to a white color in the 3D or Perspective view.
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/03.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/03.png)
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/04.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/04.png)
+
+Make sure to check all LODs to ensure the materials have been swapped properly. 
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/05.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/05.png)
+
+### 4: Select affected materials
+
+Go back to L0, and make sure you are in **Object** mode. Use the Select tab to select All objects. 
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/06.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/06.png)
+
+Enter **Polygon** mode with all objects selected. Once you are in Polygon mode, make sure that _nothing is selected_ yet, then click the Select **By Material** icon on the selection tab. 
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/07.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/07.png)
+
+Select your temporary material(s) in the Select by Material window, then click Select. 
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/08.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/08.png)
+
+You should now see all meshes with paint materials selected on L0. 
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/10.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/10.png)
+
