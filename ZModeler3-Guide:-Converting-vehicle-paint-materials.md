@@ -50,3 +50,22 @@ You should now see all meshes with paint materials selected on L0.
 
 [![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/10.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/10.png)
 
+### 5: Convert UV maps on selected materials
+
+> **Make sure in the Material Browser window that the ONLY materials in the `Scene Selection` are your temporary materials you created in step 2.** You should still be in Polygon mode, with the meshes with paint materials selected only on L0.
+
+Unclick any active selection mode icon on the Selection tab, so that you can right-click on the model. Right-click anywhere and select `Mapping > Edit UV`. You will see the `Edit UV Mapping` window. 
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/11.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/11.png)
+
+We are going to take the following steps, **in this order**:
+
+ - Copy UV#1 &rarr; UV#3
+ - Copy UV#2 &rarr; UV#1
+ - Copy UV#3 &rarr; UV#2
+
+In the `Edit UV Mapping` window, set the mode to `Generate New`, set the source to `Copy from channel #`, and set the `Edit UV Channel map #` and `Copy from channel #` options accordingly. Click OK on the UV mapping window, then re-open the UV mapping window again by right-clicking and choosing `Edit UV Mapping` again. Repeat until all 3 conversions are finished.
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/12.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/12.png) [![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/13.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/13.png) [![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/14.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/14.png)
+
+
