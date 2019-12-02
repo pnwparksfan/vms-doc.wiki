@@ -9,7 +9,7 @@ Welcome to the VMS+ wiki!
 # Developer Guides
 
  - [TODO] Overall summary of how VMS works for developers
- - [TODO] ZModeler3 guide for converting vehicle paint materials
+ - [ZModeler3 guide for converting vehicle paint materials](ZModeler3-Guide:-Converting-vehicle-paint-materials)
  - [TODO] ZModeler3 guide for setting up message board materials
  - [TODO] Setting up VMS configuration files for a new vehicle
  - [TODO] Using modkits for 30+ messages or shared messages
