@@ -68,4 +68,46 @@ In the `Edit UV Mapping` window, set the mode to `Generate New`, set the source 
 
 [![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/12.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/12.png) [![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/13.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/13.png) [![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/14.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/14.png)
 
+### 6: Create the new final material
 
+Now, for each of your original paint materials, make a copy, and give it an appropriate name. 
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/15.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/15.png)
+
+Set the new material to use `vehicle_paint1`. 
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/16.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/16.png)
+
+The new material may not copy over the correct texture selection for the `DETAIL` section. If necessary, open the Material Properties window, and change the `Texture Map` under `DETAIL` to the correct original texture (typically something like `template` or something ending in `_sign_1`).
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/17.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/17.png)
+
+### 7: Apply the new material to the selected polys
+
+Once you have the new material, click and drag it to overwrite the temporary material in the Scene Selection pane. Make sure that if you are converting multiple materials, that you replace the correct temporary material with the correct new material that matches the original material. 
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/16b.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/16b.png)
+
+You should now see your vehicle with the correct mappings in the 3D or Perspective view. 
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/18.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/18.png)
+
+Make sure that the dirt/specmap UV channel was converted correctly by enabling `Dust` on the `Structure` tab. If the dirt or the main texture looks messed up (and it was good to begin with), you may not have converted the channels correctly. 
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/19.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/19.png)
+
+### 8: De-select all polys before continuing 
+
+Before continuing to the next LOD, **MAKE SURE** that you _DESELECT_ everything in Polygon view on the current LOD you are working with. 
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/20.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/20.png)
+
+[![](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/21.png)](https://github.com/pnwparksfan/vms-doc/blob/master/tutorials/images/convertpaint1/21.png)
+
+### 9: Repeat for additional LODs
+
+Repeat steps 4-8 for each additional LOD. Skip step 6 (creating the new materials) for any materials that you have already created a new copy of. 
+
+## Conclusion
+
+That's it! Once you've converted all materials for all LODs, your model is ready. Load it in game and set the vehicle to be dirty using your trainer to make sure everything got converted correctly. 
